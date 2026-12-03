@@ -1,0 +1,18 @@
+name: "💡 Sugestão de melhoria"
+description: Uma ideia que deixaria a aula ou o material melhor.
+title: "[Lição] sugestão: "
+labels: ["melhoria"]
+body:
+  - type: dropdown
+    id: curso
+    attributes: { label: Curso, options: ["Windows Server na Prática", "Linux Server na Prática", "Os dois"] }
+  - type: input
+    id: licao
+    attributes: { label: Lição (se houver) }
+  - type: input
+    id: bloco
+    attributes: { label: Bloco ou etapa (se houver) }
+  - type: textarea
+    id: descricao
+    attributes: { label: Sua sugestão e por que ela ajuda }
+    validations: { required: true }

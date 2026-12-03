@@ -1,0 +1,26 @@
+name: "🐞 Erro"
+description: Um comando falhou, o resultado foi diferente do esperado ou um link quebrou.
+title: "[Lição] Etapa: resumo do erro"
+labels: ["erro"]
+body:
+  - type: markdown
+    attributes:
+      value: "Não coloque senhas nem dados pessoais. © 2026 Prof. Daniel Santos · Grupo Iconne"
+  - type: dropdown
+    id: curso
+    attributes: { label: Curso, options: ["Windows Server na Prática", "Linux Server na Prática"] }
+    validations: { required: true }
+  - type: input
+    id: licao
+    attributes: { label: Lição, placeholder: "L12 — DFS" }
+    validations: { required: true }
+  - type: input
+    id: bloco
+    attributes: { label: Bloco ou etapa, placeholder: "PowerShell · SRV02 · L12 Etapa 2a" }
+  - type: textarea
+    id: descricao
+    attributes: { label: O que aconteceu, description: "Passos, mensagem de erro exata (em texto), o que você já tentou." }
+    validations: { required: true }
+  - type: input
+    id: ambiente
+    attributes: { label: Ambiente, placeholder: "Windows Server 2025 / Ubuntu Server 26.04.1 LTS / Rocky 10.3 · bancada 07" }

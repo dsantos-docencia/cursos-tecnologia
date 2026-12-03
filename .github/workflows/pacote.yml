@@ -1,0 +1,31 @@
+# Gera o pacote offline (zip) e cria a Release quando o professor marca uma versão: git tag v1.0
+# © 2026 Prof. Daniel Santos · Grupo Iconne · CC BY-NC-SA 4.0
+name: Pacote offline
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Conferir que os cursos funcionam offline
+        run: |
+          # O pacote só sai se todas as páginas abrirem sem internet
+          python3 tools/check_offline.py
+      - name: Gerar o zip
+        run: |
+          # Menu, cursos, licença e LEIA-ME (sem os arquivos do repositório)
+          mkdir -p dist
+          zip -qr "dist/cursos-tecnologia-${GITHUB_REF_NAME}.zip" . -x '.*' -x '*/.*' -x 'dist/*' -x 'tools/*' -x '*.md'
+      - name: Publicar a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Cria a versão com o zip anexado e as notas geradas a partir dos commits
+          gh release create "$GITHUB_REF_NAME" dist/*.zip --title "Cursos de Tecnologia $GITHUB_REF_NAME" --generate-notes

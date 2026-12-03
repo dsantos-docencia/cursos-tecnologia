@@ -1,0 +1,35 @@
+# Aplica o rótulo do curso escolhido no formulário da Issue (Windows, Linux ou os dois)
+# © 2026 Prof. Daniel Santos · Grupo Iconne · CC BY-NC-SA 4.0
+name: Triagem
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  issues: write
+
+jobs:
+  curso:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Rótulo do curso
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          NUMBER: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.issue.body }}
+          ACTION: ${{ github.event.action }}
+        run: |
+          # Lê a primeira linha preenchida abaixo de "### Curso" (o texto da Issue vem por variável, nunca colado no script)
+          course=$(printf '%s\n' "$BODY" | tr -d '\r' | awk '/^### Curso/{f=1;next} f&&NF{print;exit}')
+          case "$course" in
+            "Windows Server na Prática") labels="windows-server" ;;
+            "Linux Server na Prática")   labels="linux-server" ;;
+            "Os dois")                   labels="windows-server,linux-server" ;;
+            *)                           labels="" ;;
+          esac
+          # Issue nova também entra na fila de análise
+          if [ "$ACTION" = "opened" ]; then labels="${labels:+$labels,}em-analise"; fi
+          # Aplica os rótulos (nada a fazer se o curso não foi informado e a Issue não é nova)
+          if [ -n "$labels" ]; then gh issue edit "$NUMBER" --add-label "$labels"; fi

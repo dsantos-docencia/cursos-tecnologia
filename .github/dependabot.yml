@@ -1,0 +1,7 @@
+# Mantém as actions dos fluxos na versão atual (abre um PR por semana quando houver novidade)
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

@@ -1,0 +1,27 @@
+# Cria ou atualiza os rótulos das Issues a partir de .github/labels.json
+# © 2026 Prof. Daniel Santos · Grupo Iconne · CC BY-NC-SA 4.0
+name: Rótulos
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/labels.json']
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Criar ou atualizar rótulos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # --force atualiza cor e descrição de um rótulo que já existe
+          jq -c '.[]' .github/labels.json | while read -r label; do
+            gh label create "$(jq -r .name <<<"$label")" --color "$(jq -r .color <<<"$label")" --description "$(jq -r .description <<<"$label")" --force
+          done

@@ -1,0 +1,20 @@
+name: "✏️ Correção"
+description: Texto errado, comando com erro de digitação ou explicação confusa.
+title: "[Lição] correção: "
+labels: ["correcao"]
+body:
+  - type: dropdown
+    id: curso
+    attributes: { label: Curso, options: ["Windows Server na Prática", "Linux Server na Prática"] }
+    validations: { required: true }
+  - type: input
+    id: licao
+    attributes: { label: Lição }
+    validations: { required: true }
+  - type: input
+    id: bloco
+    attributes: { label: Bloco ou trecho }
+  - type: textarea
+    id: descricao
+    attributes: { label: O que está escrito e como deveria ficar }
+    validations: { required: true }

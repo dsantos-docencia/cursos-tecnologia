@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Prof. Daniel Santos · Grupo Iconne">
+<meta name="description" content="Cursos interativos de infraestrutura de servidores — Senac SP e Etec. Funciona offline.">
+<title>Cursos de Tecnologia · Prof. Daniel Santos</title>
+<style>
+:root{--bg:#0a0f1e;--panel:#111a30;--panel2:#16213d;--line:#243156;--tx:#e7ecf7;--mut:#97a3c2;--ac:#4da3ff;--ac2:#9b7bff;--ok:#3ddc97;
+  --sh:0 10px 30px rgba(0,0,0,.35);--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+[data-theme=light]{--bg:#f3f6fb;--panel:#fff;--panel2:#f5f8fd;--line:#dbe3f0;--tx:#14203a;--mut:#53627f;--ac:#0b6bd3;--ac2:#6a46e0;--ok:#0e9b62;--sh:0 10px 26px rgba(20,32,58,.10)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--ac)}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 22px 40px}
+header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.mark{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;font-weight:800;box-shadow:var(--sh)}
+header h1{margin:0;font-size:1.35rem;line-height:1.2}header p{margin:2px 0 0;color:var(--mut);font-size:.86rem}
+.sp{flex:1}
+.ib{border:1px solid var(--line);background:var(--panel);color:var(--tx);border-radius:10px;height:36px;padding:0 12px;cursor:pointer;font:inherit;font-size:.86rem;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.ib:hover,.ib:focus-visible{border-color:var(--ac);outline:none}
+.lead{color:var(--mut);max-width:760px;margin:22px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.course{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--sh)}
+.course:hover{border-color:var(--ac)}
+.ch{display:flex;gap:12px;align-items:center}
+.logo{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--ac),var(--ac2));color:#fff;font-weight:800;font-size:14px}
+.course h2{margin:0;font-size:1.12rem}.pf{margin:2px 0 0;color:var(--mut);font-size:.8rem}
+.desc{margin:0;font-size:.92rem}
+.tags{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.tags li{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:2px 10px;font-size:.75rem;color:var(--mut)}
+.prog{display:flex;align-items:center;gap:10px;font-size:.8rem;color:var(--mut)}
+.prog[hidden]{display:none}.bar{flex:1;height:6px;border-radius:9px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--ok);width:0}
+.cf{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px}
+.n{color:var(--mut);font-size:.8rem}
+.go{display:inline-flex;align-items:center;gap:8px;background:var(--ac);color:#fff;text-decoration:none;font-weight:650;border-radius:10px;padding:9px 16px}
+.go:hover,.go:focus-visible{filter:brightness(1.1);outline:2px solid var(--ac2);outline-offset:2px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}
+.info section{border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:.88rem}
+.info h3{margin:0 0 6px;font-size:.95rem}.info p{margin:0;color:var(--mut)}
+footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:.8rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+@media print{.ib,.go{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="mark" aria-hidden="true">GI</div>
+  <div><h1>Cursos de Tecnologia</h1><p>Prof. Daniel Santos · Grupo Iconne · Senac SP e Etec</p></div>
+  <span class="sp"></span>
+  <a class="ib" id="issues" href="https://github.com/dsantos-docencia/cursos-tecnologia/issues/new/choose" target="_blank" rel="noopener" title="Reportar erro ou sugerir melhoria (GitHub Issues)">🐙 Reportar no GitHub</a>
+  <button class="ib" id="theme" type="button" title="Alternar tema claro/escuro">◐</button>
+</header>
+<p class="lead">Escolha o curso. Cada um é um laboratório completo, com a mesma empresa sendo montada do zero:
+teoria, implementação passo a passo com os dados da sua bancada, validação e fixação. Tudo funciona
+<b>offline</b>, direto do disco — e o botão <b>🏠 Cursos</b>, no topo de cada curso, traz você de volta para esta página.</p>
+<main class="grid">
+  <article class="course" data-key="wsv2.done" data-total="53">
+    <div class="ch"><div class="logo">WS</div><div><h2>Windows Server na Prática</h2><p class="pf">Windows Server 2025 · Windows 11 · VirtualBox</p></div></div>
+    <p class="desc">Do primeiro controlador de domínio à migração completa para servidores novos: Active Directory, DNS, DHCP com failover, GPOs, arquivos com DFS, backup e os serviços de infraestrutura de uma empresa (web, implantação por rede, VPN, atualizações e Wi-Fi corporativo).</p>
+    <ul class="tags"><li>AD DS</li><li>DNS</li><li>DHCP</li><li>GPO</li><li>DFS</li><li>FSMO</li><li>IIS</li><li>WSUS</li><li>NPS</li></ul>
+    <div class="prog" hidden><div class="bar"><i></i></div><span></span></div>
+    <div class="cf"><span class="n">53 telas</span><a class="go" href="windows-server/index.html">Abrir curso <b aria-hidden="true">→</b></a></div>
+  </article>
+  <article class="course" data-key="lx.done" data-total="55">
+    <div class="ch"><div class="logo">LX</div><div><h2>Linux Server na Prática</h2><p class="pf">Ubuntu Server 26.04.1 LTS · Rocky Linux 10 · VirtualBox</p></div></div>
+    <p class="desc">O mesmo projeto com software livre: Samba como controlador de domínio Active Directory, DNS, Kea DHCP, compartilhamentos com ACL, GPO aplicada a clientes Windows, redundância e os serviços de infraestrutura (web, PXE, VPN, espelho de pacotes e RADIUS).</p>
+    <ul class="tags"><li>Samba AD</li><li>DNS</li><li>Kea</li><li>GPO</li><li>ACL</li><li>FSMO</li><li>nginx</li><li>WireGuard</li><li>FreeRADIUS</li></ul>
+    <div class="prog" hidden><div class="bar"><i></i></div><span></span></div>
+    <div class="cf"><span class="n">55 telas</span><a class="go" href="linux-server/index.html">Abrir curso <b aria-hidden="true">→</b></a></div>
+  </article>
+</main>
+<div class="info">
+  <section><h3>💾 Sem internet no laboratório</h3><p>Baixe o pacote, extraia e abra o <code>index.html</code> no navegador. Mantenha as pastas juntas: cada curso carrega as lições da própria pasta.</p></section>
+  <section><h3>🔒 Seu progresso fica com você</h3><p>Lições concluídas e os dados da sua bancada ficam guardados só no seu navegador. Nada é enviado para servidor nenhum.</p></section>
+  <section><h3>🐙 Achou um erro?</h3><p>Use o botão <b>Reportar no GitHub</b> dentro da lição: ele já anota o curso, a lição e o bloco. Nunca coloque senhas ou dados pessoais.</p></section>
+</div>
+<footer><span>© 2026 Prof. Daniel Santos · Grupo Iconne · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></span><span>Material didático — uso não comercial, com atribuição</span></footer>
+</div>
+<script>
+/* Menu de cursos — tema e progresso lidos do armazenamento do navegador (nada sai do computador) */
+(function () {
+  'use strict';
+  function get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* armazenamento indisponível */ } }
+  var KEYS = ['wsv2.theme', 'lx.theme'];
+  var t = get(KEYS[0]) || get(KEYS[1]) ||
+    (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.setAttribute('data-theme', t);
+  document.getElementById('theme').addEventListener('click', function () {
+    t = t === 'light' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    // o tema escolhido aqui também vale dentro dos cursos
+    KEYS.forEach(function (k) { set(k, t); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.course'), function (c) {
+    var done = get(c.getAttribute('data-key')) || {}, total = +c.getAttribute('data-total') || 0, n = 0;
+    Object.keys(done).forEach(function (k) { if (done[k]) n++; });
+    if (!n || !total) return;
+    var p = c.querySelector('.prog'), pct = Math.min(100, Math.round(100 * n / total));
+    p.hidden = false; p.querySelector('i').style.width = pct + '%';
+    p.querySelector('span').textContent = n + ' de ' + total + ' concluídas';
+    c.querySelector('.go').firstChild.textContent = 'Continuar ';
+  });
+})();
+</script>
+</body>
+</html>

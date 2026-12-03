@@ -1,0 +1,37 @@
+Cursos de Tecnologia — "Windows Server na Prática" e "Linux Server na Prática"
+© 2026 Prof. Daniel Santos · Grupo Iconne · CC BY-NC-SA 4.0
+Material didático — uso não comercial, com atribuição e mesma licença.
+Online: https://dsantos-docencia.github.io/cursos-tecnologia/
+Repositório: https://github.com/dsantos-docencia/cursos-tecnologia
+
+COMO ABRIR
+  Abra o index.html desta pasta no navegador (duplo clique): é o menu de cursos.
+  Funciona offline, direto do disco (file://), sem servidor e sem internet.
+  Dentro de qualquer curso, o botão "🏠 Cursos" no topo volta para o menu.
+
+ESTRUTURA
+  index.html                 menu de cursos
+  windows-server/            curso Windows Server na Prática
+  linux-server/              curso Linux Server na Prática
+    index.html               página principal do curso
+    assets/curso.css         aparência
+    assets/comum.js          componentes comuns (diagramas, tela cheia, passo a passo, histórias)
+    assets/curso.js          motor do curso (navegação, dados da bancada, busca)
+    assets/passos.js         roteiros 👣 Passo a passo das telas que abrem com o curso
+    licoes/*.js              uma lição por arquivo, carregada quando o aluno abre a lição
+
+  Mantenha as pastas juntas: se copiar só um index.html, as lições não abrem.
+
+PUBLICAR NA REDE DA ESCOLA (opcional)
+  Copie a pasta inteira para qualquer servidor web (IIS, nginx, Apache) ou
+  compartilhamento; não há back-end. Os dados do aluno ficam no navegador dele.
+
+REPORTAR ERROS E SUGESTÕES (GitHub Issues)
+  Botão "🐙 Reportar no GitHub" no topo de cada lição: abre a Issue já com o curso,
+  a lição e o bloco preenchidos. Sem internet, use "📋 Copiar texto" e abra depois.
+  Nunca coloque senhas ou dados pessoais: as Issues são públicas.
+
+REGRA DO CURSO SOBRE SNAPSHOTS
+  Snapshot só enquanto o domínio tem um único DC (até a L10 · Fase/Etapa 3).
+  Com dois ou mais DCs, nenhum DC recebe snapshot (risco de USN rollback):
+  o ponto de volta é o backup do System State / backup do Samba.

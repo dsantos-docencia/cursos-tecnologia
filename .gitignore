@@ -1,0 +1,5 @@
+# Saídas locais dos fluxos e do sistema
+_site/
+dist/
+.DS_Store
+Thumbs.db

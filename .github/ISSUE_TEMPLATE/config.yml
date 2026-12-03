@@ -1,0 +1,9 @@
+# Só os formulários: toda Issue chega com curso, lição e bloco preenchidos
+blank_issues_enabled: false
+contact_links:
+  - name: "▶ Abrir os cursos"
+    url: https://dsantos-docencia.github.io/cursos-tecnologia/
+    about: Menu dos cursos Windows Server e Linux Server na Prática.
+  - name: "🔐 Falha de segurança ou credencial exposta"
+    url: https://github.com/dsantos-docencia/cursos-tecnologia/security/advisories/new
+    about: Canal privado. Não abra Issue pública para isso.

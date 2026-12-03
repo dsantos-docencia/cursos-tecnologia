@@ -1,0 +1,46 @@
+# Publica o menu e os cursos no GitHub Pages a cada envio para a main
+# © 2026 Prof. Daniel Santos · Grupo Iconne · CC BY-NC-SA 4.0
+name: Publicar
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Conferir que os cursos funcionam offline
+        run: |
+          # Falha se alguma página depender da internet ou faltar arquivo
+          python3 tools/check_offline.py
+      - name: Montar o site
+        run: |
+          # Copia só o que o aluno abre: menu, cursos e licença (fica de fora o que é do repositório)
+          mkdir -p _site
+          rsync -a --exclude '.*' --exclude '_site' --exclude 'tools' --exclude '*.md' ./ _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

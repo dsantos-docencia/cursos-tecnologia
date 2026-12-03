@@ -1,0 +1,10 @@
+[
+  {"name": "erro",             "color": "d73a4a", "description": "Comando falhou, resultado inesperado ou link quebrado"},
+  {"name": "correcao",         "color": "fbca04", "description": "Texto, comando ou explicação a corrigir"},
+  {"name": "melhoria",         "color": "a2eeef", "description": "Sugestão para melhorar a aula ou o material"},
+  {"name": "em-analise",       "color": "c5def5", "description": "O professor está verificando"},
+  {"name": "aguardando-aluno", "color": "f9d0c4", "description": "Falta uma informação de quem abriu"},
+  {"name": "duplicada",        "color": "cfd3d7", "description": "Já existe outra Issue sobre o mesmo ponto"},
+  {"name": "windows-server",   "color": "0078d4", "description": "Curso Windows Server na Prática"},
+  {"name": "linux-server",     "color": "e95420", "description": "Curso Linux Server na Prática"}
+]
