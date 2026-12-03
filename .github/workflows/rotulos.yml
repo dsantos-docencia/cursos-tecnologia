@@ -5,7 +5,7 @@ name: Rótulos
 on:
   push:
     branches: [main]
-    paths: ['.github/labels.json']
+    paths: ['.github/labels.json', '.github/workflows/rotulos.yml']
   workflow_dispatch:
 
 permissions:
