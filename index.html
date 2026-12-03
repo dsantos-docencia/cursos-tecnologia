@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Prof. Daniel Santos · Grupo Iconne">
-<meta name="description" content="Cursos interativos de infraestrutura de servidores — Senac SP e Etec. Funciona offline.">
+<meta name="description" content="Cursos interativos de tecnologia do Prof. Daniel Santos: laboratório real, passo a passo e funcionamento offline.">
 <title>Cursos de Tecnologia · Prof. Daniel Santos</title>
 <style>
 :root{--bg:#0a0f1e;--panel:#111a30;--panel2:#16213d;--line:#243156;--tx:#e7ecf7;--mut:#97a3c2;--ac:#4da3ff;--ac2:#9b7bff;--ok:#3ddc97;
@@ -39,6 +39,8 @@ header h1{margin:0;font-size:1.35rem;line-height:1.2}header p{margin:2px 0 0;col
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:26px}
 .info section{border:1px dashed var(--line);border-radius:14px;padding:14px 16px;font-size:.88rem}
 .info h3{margin:0 0 6px;font-size:.95rem}.info p{margin:0;color:var(--mut)}
+.welcome{margin-top:18px;border:1px solid var(--line);border-left:4px solid var(--ok);border-radius:14px;padding:16px 18px;background:var(--panel);font-size:.9rem}
+.welcome h3{margin:0 0 6px;font-size:1rem}.welcome p{margin:0;color:var(--mut)}
 footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--mut);font-size:.8rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
 @media print{.ib,.go{display:none}}
 </style>
@@ -47,12 +49,12 @@ footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:v
 <div class="wrap">
 <header>
   <div class="mark" aria-hidden="true">GI</div>
-  <div><h1>Cursos de Tecnologia</h1><p>Prof. Daniel Santos · Grupo Iconne · Senac SP e Etec</p></div>
+  <div><h1>Cursos de Tecnologia</h1><p>Prof. Daniel Santos · Grupo Iconne</p></div>
   <span class="sp"></span>
   <a class="ib" id="issues" href="https://github.com/dsantos-docencia/cursos-tecnologia/issues/new/choose" target="_blank" rel="noopener" title="Reportar erro ou sugerir melhoria (GitHub Issues)">🐙 Reportar no GitHub</a>
   <button class="ib" id="theme" type="button" title="Alternar tema claro/escuro">◐</button>
 </header>
-<p class="lead">Escolha o curso. Cada um é um laboratório completo, com a mesma empresa sendo montada do zero:
+<p class="lead">Escolha o curso. Cada um é um laboratório completo, montado do zero na sua máquina:
 teoria, implementação passo a passo com os dados da sua bancada, validação e fixação. Tudo funciona
 <b>offline</b>, direto do disco — e o botão <b>🏠 Cursos</b>, no topo de cada curso, traz você de volta para esta página.</p>
 <main class="grid">
@@ -76,6 +78,13 @@ teoria, implementação passo a passo com os dados da sua bancada, validação e
   <section><h3>🔒 Seu progresso fica com você</h3><p>Lições concluídas e os dados da sua bancada ficam guardados só no seu navegador. Nada é enviado para servidor nenhum.</p></section>
   <section><h3>🐙 Achou um erro?</h3><p>Use o botão <b>Reportar no GitHub</b> dentro da lição: ele já anota o curso, a lição e o bloco. Nunca coloque senhas ou dados pessoais.</p></section>
 </div>
+<aside class="welcome">
+  <h3>🤝 Este projeto é aberto a quem quiser somar</h3>
+  <p>Professor, aluno, ex-aluno ou profissional da área: se você testou uma lição no seu laboratório, achou um jeito mais claro de explicar,
+  quer propor um curso novo ou adaptar o material para a sua turma, você é bem-vindo. Comece por uma
+  <a href="https://github.com/dsantos-docencia/cursos-tecnologia/issues/new/choose" target="_blank" rel="noopener">Issue</a> contando a ideia; o
+  <a href="https://github.com/dsantos-docencia/cursos-tecnologia/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">guia de contribuição</a> explica o caminho. Toda contribuição aceita leva o seu nome.</p>
+</aside>
 <footer><span>© 2026 Prof. Daniel Santos · Grupo Iconne · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></span><span>Material didático — uso não comercial, com atribuição</span></footer>
 </div>
 <script>

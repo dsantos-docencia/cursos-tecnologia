@@ -1,11 +1,11 @@
 name: "💡 Sugestão de melhoria"
-description: Uma ideia que deixaria a aula ou o material melhor.
+description: Uma ideia que deixaria uma aula, o material ou o projeto melhor — inclusive um curso novo.
 title: "[Lição] sugestão: "
 labels: ["melhoria"]
 body:
   - type: dropdown
     id: curso
-    attributes: { label: Curso, options: ["Windows Server na Prática", "Linux Server na Prática", "Os dois"] }
+    attributes: { label: Curso, options: ["Windows Server na Prática", "Linux Server na Prática", "Os dois", "Curso novo"] }
   - type: input
     id: licao
     attributes: { label: Lição (se houver) }
