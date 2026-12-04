@@ -15,7 +15,7 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Criar ou atualizar rótulos
         env:
           GH_TOKEN: ${{ github.token }}
