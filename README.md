@@ -41,6 +41,8 @@ Expand-Archive -Path .\cursos-tecnologia-*.zip -DestinationPath .\cursos-tecnolo
 
 Mantenha as pastas juntas: cada curso carrega as lições da própria pasta (`licoes/`).
 
+**Rede com bloqueios?** Proxy, filtro de conteúdo, DNS ou NTP bloqueados e PCs sem administrador são comuns em instituições e empresas. Cada curso tem a página **🚧 Ambientes com bloqueios**, com o sintoma, a causa provável e a alternativa permitida — sem burlar as regras do lugar.
+
 ## Achou um erro? Tem uma sugestão?
 
 Abra uma **[Issue](https://github.com/dsantos-docencia/cursos-tecnologia/issues/new/choose)**. Dentro dos cursos, o botão **🐙 Reportar no GitHub** já preenche o curso, a lição e o bloco de código.
